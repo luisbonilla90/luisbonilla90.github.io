@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Hero",
+    "type": "section",
+    "file": "src/components/Hero.astro",
+    "documentation": "documents/components/Hero.md",
+    "primaryUsage": "Homepage fold introducing value proposition",
+    "supportsI18n": true
+  },
+  {
+    "name": "About",
+    "type": "section",
+    "file": "src/components/About.astro",
+    "documentation": "documents/components/About.md",
+    "primaryUsage": "Professional summary and highlight metrics",
+    "supportsI18n": true
+  },
+  {
+    "name": "Skills",
+    "type": "section",
+    "file": "src/components/Skills.astro",
+    "documentation": "documents/components/Skills.md",
+    "primaryUsage": "Skills grouped by discipline for recruiters",
+    "supportsI18n": true
+  },
+  {
+    "name": "Experience",
+    "type": "section",
+    "file": "src/components/Experience.astro",
+    "documentation": "documents/components/Experience.md",
+    "primaryUsage": "Timeline of professional roles and achievements",
+    "supportsI18n": true
+  },
+  {
+    "name": "Portfolio",
+    "type": "section",
+    "file": "src/components/Portfolio.astro",
+    "documentation": "documents/components/Portfolio.md",
+    "primaryUsage": "Featured projects and case studies",
+    "supportsI18n": true
+  },
+  {
+    "name": "Education",
+    "type": "section",
+    "file": "src/components/Education.astro",
+    "documentation": "documents/components/Education.md",
+    "primaryUsage": "Formal education credentials",
+    "supportsI18n": true
+  },
+  {
+    "name": "Blog",
+    "type": "section",
+    "file": "src/components/Blog.astro",
+    "documentation": "documents/components/Blog.md",
+    "primaryUsage": "Latest blog posts placeholder",
+    "supportsI18n": true
+  },
+  {
+    "name": "Contact",
+    "type": "section",
+    "file": "src/components/Contact.astro",
+    "documentation": "documents/components/Contact.md",
+    "primaryUsage": "Call to action for direct communication",
+    "supportsI18n": true
+  },
+  {
+    "name": "SiteWarning",
+    "type": "utility",
+    "file": "src/components/SiteWarning.astro",
+    "documentation": "documents/components/SiteWarning.md",
+    "primaryUsage": "Session-persistent under-construction notice",
+    "supportsI18n": true
+  },
+  {
+    "name": "BackToTop",
+    "type": "utility",
+    "file": "src/components/BackToTop.astro",
+    "documentation": "documents/components/BackToTop.md",
+    "primaryUsage": "Scroll-to-top button for long pages",
+    "supportsI18n": true
+  },
+  {
+    "name": "LanguageSelector",
+    "type": "client-island",
+    "file": "src/components/LanguageSelector.astro",
+    "documentation": "documents/components/LanguageSelector.md",
+    "primaryUsage": "Runtime locale switching",
+    "supportsI18n": true
+  },
+  {
+    "name": "ThemeToggle",
+    "type": "client-island",
+    "file": "src/components/ThemeToggle.astro",
+    "documentation": "documents/components/ThemeToggle.md",
+    "primaryUsage": "Dark/light theme switching",
+    "supportsI18n": false
+  },
+  {
+    "name": "WebVitals",
+    "type": "analytics",
+    "file": "src/components/WebVitals.astro",
+    "documentation": "documents/components/WebVitals.md",
+    "primaryUsage": "Core Web Vitals reporting to Pirsch",
+    "supportsI18n": false
+  },
+  {
+    "name": "SEO",
+    "type": "seo",
+    "file": "src/components/seo/SEO.astro",
+    "documentation": "documents/components/seo/SEO.md",
+    "primaryUsage": "Meta tags and social previews",
+    "supportsI18n": true
+  },
+  {
+    "name": "ArticleSchema",
+    "type": "seo",
+    "file": "src/components/seo/ArticleSchema.astro",
+    "documentation": "documents/components/seo/ArticleSchema.md",
+    "primaryUsage": "Structured data for blog posts",
+    "supportsI18n": true
+  },
+  {
+    "name": "FAQSchema",
+    "type": "seo",
+    "file": "src/components/seo/FAQSchema.astro",
+    "documentation": "documents/components/seo/FAQSchema.md",
+    "primaryUsage": "Structured data for FAQ sections",
+    "supportsI18n": true
+  },
+  {
+    "name": "PersonSchema",
+    "type": "seo",
+    "file": "src/components/seo/PersonSchema.astro",
+    "documentation": "documents/components/seo/PersonSchema.md",
+    "primaryUsage": "Structured data for personal profile",
+    "supportsI18n": true
+  },
+  {
+    "name": "WebSiteSchema",
+    "type": "seo",
+    "file": "src/components/seo/WebSiteSchema.astro",
+    "documentation": "documents/components/seo/WebSiteSchema.md",
+    "primaryUsage": "Structured data for site entity",
+    "supportsI18n": true
+  }
+]

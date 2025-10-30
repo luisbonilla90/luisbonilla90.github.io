@@ -17,13 +17,10 @@
   // This script runs on the client side with partial hydration
   import { ThemeManager } from '/assets/js/core/theme-manager.js';  
   
-  // Initialize theme manager
-  let themeManager: ThemeManager | null  = null;
-  
   function initThemeToggle() {
     try {
-      themeManager = new ThemeManager();
-      console.log('Theme manager initialized');
+      new ThemeManager();
+      console.warn('Theme manager initialized');
     } catch (error) {
       console.error('Failed to initialize theme manager:', error);
     }
