@@ -29,7 +29,7 @@ Welcome to the luisbonilla90.github.io documentation!
 
 ### Resume and Downloads
 - **[Resume Downloader Guide](./resume-downloader-guide.md)** - Resume download feature documentation
-- **[Resume (Markdown)](./resume.md)** - Resume in Markdown format
+- **[Resume sources](./resume/)** - HTML sources of the public PDFs (`npm run build:resume`)
 - **[Resume PDF (English)](./Luis_Bonilla_Resume_en.pdf)** - Downloadable English resume
 - **[Resume PDF (Spanish)](./Luis_Bonilla_Resume_es.pdf)** - Downloadable Spanish resume
 
