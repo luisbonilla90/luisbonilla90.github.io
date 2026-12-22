@@ -190,4 +190,4 @@ Remember: Accessibility is not a feature—it's a fundamental aspect of quality 
 
 ---
 
-**About the Author**: Luis Bonilla is a Software Engineer and Technical Lead passionate about creating inclusive digital experiences that work for everyone.
+**About the Author**: Luis Bonilla is a Software Engineer and Technology Lead with 15+ years of experience.

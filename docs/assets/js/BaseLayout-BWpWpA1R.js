@@ -41,7 +41,7 @@ const $$WebSiteSchema = createComponent(($$result, $$props, $$slots) => {
   Astro2.self = $$WebSiteSchema;
   const {
     name = "Luis Bonilla - Software Engineer",
-    description = "Personal website and blog of Luis Bonilla, Software Engineer and Technical Lead"
+    description = "Personal website and blog of Luis Bonilla, Senior Software Engineer and Technology Lead"
   } = Astro2.props;
   const siteURL = Astro2.site || "https://luisbonilla90.github.io";
   const schema = {
@@ -75,13 +75,13 @@ const $$PersonSchema = createComponent(($$result, $$props, $$slots) => {
   const {
     name,
     jobTitle,
-    description = "Software Engineer & Technical Lead with 15+ years of international experience",
+    description = "Senior Software Engineer & Technology Lead with 15+ years of international experience",
     email = "lbonillav7@gmail.com",
     url,
     image = "/assets/img/profile.jpg",
     sameAs = [
       "https://github.com/luisbonilla90",
-      "https://linkedin.com/in/luisbonilla90"
+      "https://linkedin.com/in/luis-bonilla-villalobos"
     ]
   } = Astro2.props;
   const siteURL = Astro2.site || "https://luisbonilla90.github.io";
@@ -108,8 +108,9 @@ const $$PersonSchema = createComponent(($$result, $$props, $$slots) => {
       "React",
       "Node.js",
       "Python",
-      "AWS",
-      "Digital Transformation",
+      "TypeScript",
+      "Applied AI",
+      "Model Context Protocol",
       "Agile Methodologies"
     ]
   };
@@ -133,8 +134,8 @@ const $$BaseLayout = createComponent(($$result, $$props, $$slots) => {
   const Astro2 = $$result.createAstro($$Astro, $$props, $$slots);
   Astro2.self = $$BaseLayout;
   const {
-    title = "Luis Bonilla - Software Engineer & Technical Lead | 15+ Years Experience",
-    description = "Luis Bonilla is a Software Engineer & Technical Lead specializing in React, Node.js, Python, AWS, and digital transformation. 15+ years building scalable web applications and leading technical teams.",
+    title = "Luis Bonilla - Senior Software Engineer & Technology Lead | 15+ Years Experience",
+    description = "Luis Bonilla is a Senior Software Engineer & Technology Lead specializing in React, TypeScript, Node.js, Python, and applied AI. 15+ years of experience; leading teams since 2020.",
     lang = "en",
     image,
     imageAlt,
@@ -152,9 +153,9 @@ const $$BaseLayout = createComponent(($$result, $$props, $$slots) => {
       if (lastTheme) {document.documentElement.setAttribute("data-theme", lastTheme);}
       if (lastLanguage) {document.documentElement.setAttribute("lang", lastLanguage);}
     <\/script>`, '</head> <body> <!-- Header --> <header role="banner"> <div class="container"> <h1 class="site-title" data-i18n="header.site_title">Luis Bonilla</h1> <!-- Mobile Menu Toggle --> <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" data-i18n-aria-label="header.aria_labels.mobile_menu" aria-expanded="false" aria-controls="main-navigation"> <span class="hamburger-icon" aria-hidden="true"> <span class="hamburger-line"></span> <span class="hamburger-line"></span> <span class="hamburger-line"></span> </span> </button> <!-- Navigation --> <nav id="main-navigation" role="navigation" aria-label="Main navigation" data-i18n-aria-label="header.aria_labels.main_navigation" class="main-navigation"> <ul class="nav-menu"> <li> <a href="#about" aria-label="Navigate to About section" data-i18n-aria-label="header.aria_labels.nav_about" data-i18n="header.nav.about">About</a> </li> <li> <a href="#skills" aria-label="Navigate to Skills section" data-i18n-aria-label="header.aria_labels.nav_skills" data-i18n="header.nav.skills">Skills</a> </li> <li> <a href="#experience" aria-label="Navigate to Experience section" data-i18n-aria-label="header.aria_labels.nav_experience" data-i18n="header.nav.experience">Experience</a> </li> <li> <a href="#portfolio" aria-label="Navigate to Portfolio section" data-i18n-aria-label="header.aria_labels.nav_portfolio" data-i18n="header.nav.portfolio">Portfolio</a> </li> <li> <a href="#blog" aria-label="Navigate to Blog section" data-i18n-aria-label="header.aria_labels.nav_blog" data-i18n="header.nav.blog">Blog</a> </li> <li> <a href="#contact" aria-label="Navigate to Contact section" data-i18n-aria-label="header.aria_labels.nav_contact" data-i18n="header.nav.contact">Contact</a> </li> </ul> </nav> <!-- Theme Toggle Island --> <div class="theme-controls"> <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle between light and dark theme" data-i18n-aria-label="header.aria_labels.theme_toggle" aria-pressed="false"> <span aria-hidden="true" data-theme-icon>\u{1F319}</span> <span class="theme-toggle-text" data-i18n="header.theme_toggle">Toggle Theme</span> </button> </div> <!-- Language Switcher Island --> <div class="language-switcher"> <label for="language-select" class="visually-hidden">Select language</label> <select id="language-select" aria-label="Select language" data-current-text="EN"> <option value="en" data-flag="\u{1F1FA}\u{1F1F8}" data-text="EN">\u{1F1FA}\u{1F1F8}</option> <option value="es" data-flag="\u{1F1E8}\u{1F1F7}" data-text="ES">\u{1F1E8}\u{1F1F7}</option> </select> </div> </div> </header> <!-- Main Content --> <main role="main" id="main-content"> ', ` </main> <!-- Footer --> <footer role="contentinfo"> <div class="container"> <div class="footer-content"> <div class="footer-section"> <h3 data-i18n="footer.title">Luis Bonilla Villalobos</h3> <p data-i18n="footer.subtitle">
-Software Engineer | Technical Lead | Innovation Consultant
+Senior Software Engineer | Technology Lead | Applied AI
 </p> <p data-i18n="footer.description">
-Passionate about creating meaningful, scalable, and maintainable solutions.
+Software engineer in Costa Rica, working remotely with US companies.
 </p> </div> <div class="footer-section"> <h4 data-i18n="footer.sections.contact">Contact</h4> <p> <span aria-hidden="true">\u{1F4E7}</span> <a href="mailto:lbonillav7@gmail.com" aria-label="Email lbonillav7@gmail.com" data-i18n-aria-label="footer.aria_labels.email_lbonilla">lbonillav7@gmail.com</a> </p> <p> <span aria-hidden="true">\u{1F4CD}</span> <span data-i18n="footer.location">San Jos\xE9, Costa Rica</span> </p> </div> <div class="footer-section"> <h4 data-i18n="footer.sections.quick_links">Quick Links</h4> <nav aria-label="Footer navigation" data-i18n-aria-label="footer.aria_labels.footer_nav"> <ul> <li> <a href="#about" aria-label="Navigate to About section" data-i18n-aria-label="footer.aria_labels.nav_about" data-i18n="footer.nav.about">About</a> </li> <li> <a href="#skills" aria-label="Navigate to Skills section" data-i18n-aria-label="footer.aria_labels.nav_skills" data-i18n="footer.nav.skills">Skills</a> </li> <li> <a href="#experience" aria-label="Navigate to Experience section" data-i18n-aria-label="footer.aria_labels.nav_experience" data-i18n="footer.nav.experience">Experience</a> </li> <li> <a href="#contact" aria-label="Navigate to Contact section" data-i18n-aria-label="footer.aria_labels.nav_contact" data-i18n="footer.nav.contact">Contact</a> </li> </ul> </nav> </div> </div> <div class="footer-bottom"> <p>
 &copy; <span id="year"></span> <span data-i18n="footer.copyright">Luis Bonilla Villalobos. All rights reserved.</span> </p> </div> </div> </footer> <!-- Client-side scripts for interactivity --> <!-- Module Preloading: Story 2 - Preload critical JavaScript modules --> <!-- This tells the browser to start downloading these modules early, before they're needed --> <link rel="modulepreload" href="/assets/js/main.js"> <link rel="modulepreload" href="/assets/js/core/i18n.js"> <link rel="modulepreload" href="/assets/js/core/theme-manager.js"> <script>
       // Mobile menu toggle
@@ -183,7 +184,7 @@ Passionate about creating meaningful, scalable, and maintainable solutions.
       if (yearElement) {
         yearElement.textContent = new Date().getFullYear().toString();
       }
-    <\/script> <!-- Load theme manager and i18n as modules --> <script type="module" src="/assets/js/main.js"><\/script> <!-- Web Vitals monitoring --> `, " </body></html>"])), addAttribute(lang, "lang"), title, renderComponent($$result, "SEO", $$SEO, { "title": title, "description": description, "lang": lang, "image": image, "imageAlt": imageAlt, "article": article, "publishedTime": publishedTime, "modifiedTime": modifiedTime, "author": author, "tags": tags, "alternateURLs": alternateURLs }), renderComponent($$result, "WebSiteSchema", $$WebSiteSchema, {}), includePersonSchema && renderTemplate`${renderComponent($$result, "PersonSchema", $$PersonSchema, { "name": "Luis Bonilla Villalobos", "jobTitle": "Software Engineer & Technical Lead" })}`, renderHead(), renderSlot($$result, $$slots["default"]), renderComponent($$result, "WebVitals", $$WebVitals, {}));
+    <\/script> <!-- Load theme manager and i18n as modules --> <script type="module" src="/assets/js/main.js"><\/script> <!-- Web Vitals monitoring --> `, " </body></html>"])), addAttribute(lang, "lang"), title, renderComponent($$result, "SEO", $$SEO, { "title": title, "description": description, "lang": lang, "image": image, "imageAlt": imageAlt, "article": article, "publishedTime": publishedTime, "modifiedTime": modifiedTime, "author": author, "tags": tags, "alternateURLs": alternateURLs }), renderComponent($$result, "WebSiteSchema", $$WebSiteSchema, {}), includePersonSchema && renderTemplate`${renderComponent($$result, "PersonSchema", $$PersonSchema, { "name": "Luis Bonilla Villalobos", "jobTitle": "Senior Software Engineer & Technology Lead" })}`, renderHead(), renderSlot($$result, $$slots["default"]), renderComponent($$result, "WebVitals", $$WebVitals, {}));
 }, "/mnt/ubuntu-data/projects/codebase/portfolio-codegraph/src/layouts/BaseLayout.astro", void 0);
 
 export { $$BaseLayout as $ };

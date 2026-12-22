@@ -12,7 +12,7 @@ export const GET: APIRoute = async (context) => {
 
   return rss({
     title: 'Luis Bonilla - Software Engineer Blog',
-    description: 'Insights on software engineering, technical leadership, and digital transformation from Luis Bonilla',
+    description: 'Articles on software engineering, technical leadership, and applied AI from Luis Bonilla',
     site: context.site || 'https://luisbonilla90.github.io',
     items: publishedPosts.map((post) => ({
       title: post.data.title,
