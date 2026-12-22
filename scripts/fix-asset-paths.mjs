@@ -2,68 +2,40 @@
 
 /**
  * Post-build script to fix asset paths in HTML files
- * Converts absolute paths (/assets/...) to relative paths (assets/...)
- * and fixes CSS file names with underscores
+ * - Points CSS links at the files renamed by rename-assets.mjs (no leading underscore)
+ * - Makes every asset path root-absolute (/assets/...): the site is served from the
+ *   domain root, and relative paths return 404 on nested pages such as /es/portfolio/
+ *
+ * Usage: node scripts/fix-asset-paths.mjs [directory]   (default: docs)
  */
-
-console.warn('🔧 Fixing asset paths in HTML files...');
 
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { dirname } from 'path';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-const docsDir = path.join(__dirname, '..', 'docs');
+const scriptDir = path.dirname(fileURLToPath(import.meta.url));
+const targetDir = process.argv[2] || path.join(scriptDir, '..', 'docs');
 
 function fixAssetPaths(dir) {
-  const items = fs.readdirSync(dir);
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const fullPath = path.join(dir, entry.name);
 
-  for (const item of items) {
-    const fullPath = path.join(dir, item);
-    const stat = fs.statSync(fullPath);
-
-    if (stat.isDirectory()) {
-      // Recursively process subdirectories
+    if (entry.isDirectory()) {
       fixAssetPaths(fullPath);
-    } else if (stat.isFile() && item.endsWith('.html')) {
-      // Read HTML file
-      let content = fs.readFileSync(fullPath, 'utf-8');
-      let modified = false;
+    } else if (entry.name.endsWith('.html')) {
+      const original = fs.readFileSync(fullPath, 'utf-8');
+      const fixed = original
+        .replace(/(href|src)="assets\//g, '$1="/assets/')
+        .replace(/href="\/assets\/css\/_/g, 'href="/assets/css/');
 
-      // Fix CSS path: convert /assets/css/_slug_-*.css to assets/css/slug_-*.css
-      const cssRegex = /href="\/assets\/css\/_slug_-([^"]*\.css)"/g;
-      if (cssRegex.test(content)) {
-        content = content.replace(cssRegex, 'href="assets/css/slug_-$1"');
-        modified = true;
-        console.warn(`  ✓ Fixed CSS paths in ${item}`);
-      }
-
-      // Fix JS paths: convert /assets/js/ to assets/js/
-      const jsRegex = /src="\/assets\/js\/([^"]*)"/g;
-      if (jsRegex.test(content)) {
-        content = content.replace(jsRegex, 'src="assets/js/$1"');
-        modified = true;
-        console.warn(`  ✓ Fixed JS paths in ${item}`);
-      }
-
-      // Fix general asset paths: convert /assets/ to assets/
-      const assetRegex = /href="\/assets\/([^"]*)"/g;
-      if (assetRegex.test(content)) {
-        content = content.replace(assetRegex, 'href="assets/$1"');
-        modified = true;
-        console.warn(`  ✓ Fixed general asset paths in ${item}`);
-      }
-
-      // Write back if modified
-      if (modified) {
-        fs.writeFileSync(fullPath, content, 'utf-8');
+      if (fixed !== original) {
+        fs.writeFileSync(fullPath, fixed, 'utf-8');
+        console.warn(`  ✓ Fixed asset paths in ${path.relative(targetDir, fullPath)}`);
       }
     }
   }
 }
 
-fixAssetPaths(docsDir);
+console.warn('🔧 Fixing asset paths in HTML files...');
+fixAssetPaths(targetDir);
 console.warn('✅ Asset path fixing complete!');

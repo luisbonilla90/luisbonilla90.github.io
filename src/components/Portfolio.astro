@@ -1,6 +1,15 @@
 ---
 // Portfolio Section Component
-// Featured projects showcase (placeholder for now)
+// Projects come from the locale files, which the client-side i18n also reads
+import en from '../../public/locales/en.json';
+import es from '../../public/locales/es.json';
+
+interface Props {
+  lang?: 'en' | 'es';
+}
+
+const { lang = 'en' } = Astro.props;
+const { heading, view_code: viewCode, projects } = { en, es }[lang].portfolio;
 ---
 
 <section
@@ -9,19 +18,47 @@
   aria-labelledby="portfolio-heading"
 >
   <div class="container">
-    <h2 id="portfolio-heading" data-i18n="portfolio.heading">
-      Featured Projects
-    </h2>
+    <h2 id="portfolio-heading" data-i18n="portfolio.heading">{heading}</h2>
     <div class="projects">
-      <div class="project-placeholder" role="status" aria-live="polite">
-        <p>
-          <span aria-hidden="true">🚀</span>
-          <span data-i18n="portfolio.placeholder"
-            >Project showcase coming soon. Currently focusing on new
-            innovations in digital transformation and automation.</span
-          >
-        </p>
-      </div>
+      {
+        projects.map((project, i) => {
+          const key = `portfolio.projects.${i}`;
+          return (
+            <article class="project-card" aria-labelledby={`project-${project.id}`}>
+              <div class="project-content">
+                <h3 id={`project-${project.id}`}>{project.title}</h3>
+                <p class="project-category" data-i18n={`${key}.category`}>
+                  {project.category}
+                </p>
+                <p data-i18n={`${key}.description`}>{project.description}</p>
+                <ul class="project-highlights">
+                  {project.highlights.map((highlight, j) => (
+                    <li data-i18n={`${key}.highlights.${j}`}>{highlight}</li>
+                  ))}
+                </ul>
+                <p class="project-credit" data-i18n={`${key}.credit`}>
+                  {project.credit}
+                </p>
+                <div class="project-tags">
+                  {project.technologies.map((technology) => (
+                    <span class="project-tag">{technology}</span>
+                  ))}
+                </div>
+                <a
+                  class="btn btn-primary"
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener"
+                  aria-describedby={`project-${project.id}`}
+                  data-i18n="portfolio.view_code"
+                >
+                  {viewCode}
+                </a>
+              </div>
+            </article>
+          );
+        })
+      }
     </div>
   </div>
 </section>

@@ -54,9 +54,8 @@ test.describe('Navigation and Asset Loading', () => {
     const cssLink = page.locator('link[rel="stylesheet"]');
     const href = await cssLink.first().getAttribute('href');
     
-    expect(href).toBe('assets/css/slug_-Brwjqqt2.css');
+    expect(href).toMatch(/^\/assets\/css\/slug_-[\w-]+\.css$/);
     expect(href).not.toContain('./');
-    expect(href).not.toMatch(/^\//); // Should not start with absolute path
   });
 
   test('should navigate to sections using anchor links', async ({ page }) => {
