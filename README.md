@@ -324,11 +324,11 @@ ISC License - See LICENSE file for details.
 
 **Luis Bonilla Villalobos**
 
-- Software Engineer & Technical Lead
+- Senior Software Engineer & Technology Lead
 - Location: San José, Costa Rica
 - Email: lbonillav7@gmail.com
 - GitHub: [@luisbonilla90](https://github.com/luisbonilla90)
-- LinkedIn: [luisbonilla90](https://linkedin.com/in/luisbonilla90)
+- LinkedIn: [luis-bonilla-villalobos](https://linkedin.com/in/luis-bonilla-villalobos)
 
 ---
 
