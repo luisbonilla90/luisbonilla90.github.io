@@ -327,4 +327,4 @@ Remember: Code is read far more often than it's written. Invest time in making i
 
 ---
 
-**About the Author**: Luis Bonilla is a Software Engineer and Technical Lead with 15+ years of experience building scalable applications and mentoring development teams.
+**About the Author**: Luis Bonilla is a Software Engineer and Technology Lead with 15+ years of experience.

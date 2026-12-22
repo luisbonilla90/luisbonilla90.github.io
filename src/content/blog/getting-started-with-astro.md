@@ -107,4 +107,4 @@ A: Astro is ideal for content-focused sites like blogs, documentation, portfolio
 
 ---
 
-**About the Author**: Luis Bonilla is a Software Engineer and Technical Lead with 15+ years of experience in web development and digital transformation.
+**About the Author**: Luis Bonilla is a Software Engineer and Technology Lead with 15+ years of experience in web development.

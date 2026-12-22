@@ -1,21 +1,22 @@
 ---
-// Hero Section Component
-// Main landing section with introduction and call-to-action
+// Hero Section Component: introduction and call-to-action
+// Texts come from the locale files, which the client-side i18n also reads
+import en from '../../public/locales/en.json';
+import es from '../../public/locales/es.json';
+
+interface Props {
+  lang?: 'en' | 'es';
+}
+
+const { lang = 'en' } = Astro.props;
+const { hero } = { en, es }[lang];
 ---
 
 <section id="hero" class="hero-section" aria-labelledby="hero-title">
   <div class="container">
-    <h1 id="hero-title" class="hero-title" data-i18n="hero.title">
-      Luis Bonilla Villalobos
-    </h1>
-    <p class="hero-subtitle" data-i18n="hero.subtitle">
-      Software Engineer | Technical Lead | Innovation Consultant
-    </p>
-    <p class="hero-tagline" data-i18n="hero.tagline">
-      Dynamic and highly creative software engineer with over 15 years of
-      international experience delivering innovative solutions for leading
-      companies in the US.
-    </p>
+    <h1 id="hero-title" class="hero-title" data-i18n="hero.title">{hero.title}</h1>
+    <p class="hero-subtitle" data-i18n="hero.subtitle">{hero.subtitle}</p>
+    <p class="hero-tagline" data-i18n="hero.tagline">{hero.tagline}</p>
     <div class="hero-cta">
       <a
         href="#contact"
@@ -26,10 +27,10 @@
         >Get In Touch</a
       >
       <a
-        href="docs/resume.md"
+        href={`/resume/Luis_Bonilla_Resume_${lang}.pdf`}
         id="download-resume-btn"
         class="btn btn-secondary"
-        aria-label="Open resume markdown"
+        aria-label={hero.aria_labels.cta_resume}
         data-i18n-aria-label="hero.aria_labels.cta_resume"
       >
         <span aria-hidden="true">📄</span>

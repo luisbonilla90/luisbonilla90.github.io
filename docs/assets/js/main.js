@@ -51,9 +51,8 @@ function initializeResumeDownloader() {
     if (downloadButton) {
       downloadButton.addEventListener('click', async (event) => {
         event.preventDefault();
-        // Use detected browser language from global app state if available
-        const lang = (window.portfolioApp && window.portfolioApp.browserLanguage) ? window.portfolioApp.browserLanguage : null;
-        await resumeDownloader.downloadResume(downloadButton, lang);
+        // Without an explicit language, the downloader uses the one selected on the site
+        await resumeDownloader.downloadResume(downloadButton);
       });
       
       console.log('Resume downloader initialized successfully');
