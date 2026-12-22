@@ -1,6 +1,6 @@
 {
-  "page_title": "Luis Bonilla - Ingeniero de Software | Líder Técnico",
-  "meta_description": "Luis Bonilla - Ingeniero de Software y Líder Técnico con más de 15 años de experiencia. Experto en React, Node.js, Python, AWS y transformación digital. Disponible para proyectos innovadores.",
+  "page_title": "Luis Bonilla - Ingeniero de Software Senior | Líder de Tecnología",
+  "meta_description": "Luis Bonilla - Ingeniero de Software Senior y Líder de Tecnología con más de 15 años de experiencia en React, TypeScript, Node.js, Python e IA aplicada. Disponible para trabajo remoto.",
   "site_warning": {
     "text": "Este sitio está en construcción:",
     "description": "Algunas secciones pueden estar incompletas o actualmente en desarrollo.",
@@ -32,8 +32,8 @@
   },
   "hero": {
     "title": "Luis Bonilla Villalobos",
-    "subtitle": "Ingeniero de Software | Líder Técnico | Consultor de Innovación",
-    "tagline": "Ingeniero de software dinámico y altamente creativo con más de 15 años de experiencia internacional brindando soluciones innovadoras para empresas líderes en EE.UU.",
+    "subtitle": "Ingeniero de Software Senior | Líder de Tecnología | IA Aplicada",
+    "tagline": "Más de 15 años desarrollando software para empresas de EE. UU. Desde Costa Rica, disponible para trabajo remoto con EE. UU.",
     "cta_contact": "Contáctame",
     "cta_resume": "Currículum",
     "location": "San José, Costa Rica",
@@ -44,108 +44,117 @@
   },
   "about": {
     "heading": "Resumen Profesional",
-    "lead": "Ingeniero de software dinámico y altamente creativo con más de 15 años de experiencia internacional brindando soluciones innovadoras para empresas líderes en EE.UU. Reconocido por liderazgo técnico, construcción y empoderamiento de equipos de alto rendimiento, e impulso de mejora continua.",
-    "content": "Apasionado por contribuir como colaborador individual que une creatividad, profundidad técnica y colaboración para entregar resultados significativos. Después de un período dedicado a consultoría e I+D de productos, estoy ansioso por aportar mi experiencia en innovación, automatización y transformación digital a organizaciones con visión de futuro.",
+    "lead": "Ingeniero de software con más de 15 años de experiencia en productos para empresas de EE. UU., entre ellas Sephora, Apple y Nissan. He liderado equipos desde 2020.",
+    "content": "Trabajo con operaciones y usuarios finales para definir requerimientos y entregar software. Uso agentes de IA para la implementación y verifico su trabajo con pruebas, análisis de impacto con grafos de código y revisión. He trabajado con datos sensibles y regulados (PII, HIPAA). Trabajo en español e inglés.",
     "highlights": {
       "experience": {
         "value": "15+",
         "label": "Años de Experiencia",
         "aria_label": "más de 15"
       },
-      "companies": {
-        "value": "5+",
-        "label": "Empresas Importantes",
-        "aria_label": "más de 5"
-      },
-      "commitment": {
-        "value": "100%",
-        "label": "Compromiso con la Calidad",
-        "aria_label": "100 por ciento"
+      "team": {
+        "value": "8",
+        "label": "Personas en el Mayor Equipo Liderado",
+        "aria_label": "8"
       }
     }
   },
   "skills": {
-    "heading": "Habilidades Clave",
-    "frontend": {
-      "title": "Front-End",
-      "items": [
-        "JavaScript",
-        "React",
-        "Bootstrap",
-        "Tailwind"
-      ]
-    },
-    "backend": {
-      "title": "Back-End",
-      "items": [
-        "NodeJS",
-        "Python",
-        "Django",
-        "Flask (anecdótico)",
-        ".NET / Ruby on Rails (anecdótico)"
-      ]
-    },
-    "databases": {
-      "title": "Bases de Datos",
-      "items": [
-        "PostgreSQL",
-        "MSSQL",
-        "MySQL"
-      ]
-    },
-    "devops": {
-      "title": "DevOps y Nube",
-      "items": [
-        "Docker",
-        "CI/CD",
-        "Terraform",
-        "AWS",
-        "Prometheus",
-        "Grafana"
-      ]
-    },
-    "project_management": {
-      "title": "Gestión de Proyectos",
-      "items": [
-        "Metodologías Ágiles",
-        "Jira",
-        "Git / Control de Versiones",
-        "Ruta Crítica"
-      ]
-    },
-    "collaboration": {
-      "title": "Colaboración y Comunicación",
-      "items": [
-        "Mediación y liderazgo interfuncional",
-        "Mentoría",
-        "Documentación técnica",
-        "Bilingüe (Español / Inglés)"
-      ]
-    }
+    "heading": "Habilidades",
+    "categories": [
+      {
+        "title": "IA y Agentes",
+        "items": [
+          "Claude Code",
+          "Orquestación multiagente",
+          "Servidores MCP",
+          "Skills de agentes",
+          "RAG, LangChain, Ollama",
+          "Grafos de conocimiento de código"
+        ]
+      },
+      {
+        "title": "Front-End",
+        "items": [
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "Radix UI"
+        ]
+      },
+      {
+        "title": "Back-End",
+        "items": [
+          "Node.js",
+          "Python",
+          "Django, Flask",
+          "Ruby on Rails",
+          "PostgreSQL",
+          "Redis"
+        ]
+      },
+      {
+        "title": "Prácticas",
+        "items": [
+          "Levantamiento de requerimientos",
+          "Arquitectura de soluciones",
+          "Clean Architecture, SOLID",
+          "TDD",
+          "Revisión de código"
+        ]
+      },
+      {
+        "title": "Datos y Cumplimiento",
+        "items": [
+          "Limpieza de datos con Python",
+          "Power BI",
+          "ArcGIS",
+          "PII, HIPAA"
+        ]
+      },
+      {
+        "title": "DevOps y Nube",
+        "items": [
+          "Docker",
+          "CI/CD",
+          "Terraform",
+          "AWS",
+          "Prometheus, Grafana"
+        ]
+      }
+    ]
   },
   "experience": {
     "heading": "Experiencia Profesional",
     "jobs": [
       {
-        "title": "Consultor Independiente y Líder de Innovación Tecnológica",
-        "company": "",
-        "period": "Ene 2025 – Presente",
+        "title": "Senior Full-Stack Engineer – Sofar Sounds",
+        "company": "vía Please and Thank You",
+        "period": "Mar 2026 – Dic 2026",
         "highlights": [
-          "Lideré proyectos de transformación digital y automatización para PYMEs y startups, implementando soluciones SaaS con arquitectura limpia y tecnologías modernas (Node.js, Python, PostgreSQL, Redis) capaces de procesamiento de datos a gran escala (>5,000 URLs/hora).",
-          "Desarrollé pipelines de CI/CD, pruebas automatizadas (>85% de cobertura) y monitoreo integral (Prometheus, Grafana) para operaciones confiables.",
-          "Gestioné migraciones a la nube para mejorar la velocidad de entrega y resiliencia; mentoricé equipos y promoví documentación y mejores prácticas.",
-          "Impulsé I+D de productos en inteligencia de medios (NLP, análisis de sentimiento, KPIs de reputación)."
+          "Trabajé directamente con Ops y usuarios finales para definir y entregar funcionalidades de la plataforma interna que gestiona eventos, venues, artistas y ventas (React, TypeScript, Radix UI).",
+          "Entregué épicas usando varios agentes de IA para la implementación, la revisión y las pruebas.",
+          "Construí skills reutilizables de agentes: generación de componentes React desde Figma, validación de diseño, QA visual y de accesibilidad, y automatización de Jira.",
+          "Construí la integración de la plataforma con Shopify: creación automática de productos, publicación programada y archivado, con manejo de fallas de Shopify."
         ]
       },
       {
-        "title": "Líder Técnico – Nissan",
+        "title": "Ingeniero de Software y Arquitecto Independiente",
+        "period": "Ene 2025 – Mar 2026",
+        "highlights": [
+          "Arquitecto de soluciones para el SINAC, Sistema Nacional de Áreas de Conservación (may – nov 2025): limpié y reestructuré con Python un sistema de información interinstitucional basado en Excel, y construí dashboards en Power BI y un prototipo con ArcGIS.",
+          "Documenté la arquitectura propuesta para el SINAC: diagramas de contexto, componentes y entidad-relación, casos de uso y contratos de servicio.",
+          "Estabilicé un MVP para entrenar aperturas de ajedrez de un cliente privado: dividí archivos monolíticos en módulos, corregí flujos rotos y resolví inconsistencias entre navegadores."
+        ]
+      },
+      {
+        "title": "Líder Técnico – Nissan e Infiniti Canadá",
         "company": "vía Critical Mass, Costa Rica",
         "period": "Jun 2023 – Ene 2025",
         "highlights": [
-          "Revitalicé proyecto crítico aplicando estándares de codificación, mejorando eficiencia y robustez",
-          "Implementé pruebas unitarias integrales y prácticas TDD, reduciendo regresiones",
-          "Optimicé procesos de revisión de código y cultivé un ambiente colaborativo en el equipo",
-          "Coordiné con múltiples equipos para mejorar procesos de CI/CD y restaurar despliegues oportunos"
+          "Lideré un equipo de 8 personas en un producto que llevaba un año sin release; entregamos el primero en 2 meses.",
+          "Introduje TDD, revisión de código estructurada y pruebas por rama para contener la deuda técnica.",
+          "Reemplacé los ciclos de UAT por demos de producto y coordiné con la dirección de QA la incorporación de horas de QA Lead."
         ]
       },
       {
@@ -153,35 +162,40 @@
         "company": "vía Critical Mass, Costa Rica",
         "period": "Nov 2022 – Jun 2023",
         "highlights": [
-          "Lideré equipo para mejorar mantenibilidad, rendimiento y limpieza de código en productos clave",
-          "Utilicé Python y tecnologías frontend modernas para optimizar funcionalidades",
-          "Supervisé entrega de proyectos, incluyendo entrevistas de candidatos y comunicación entre equipos"
+          "Lideré un equipo de 5 personas en la modernización de un producto interno (Python, Flask, renovación del frontend).",
+          "Entrevisté candidatos y fui responsable de la entrega."
         ]
       },
       {
-        "title": "Desarrollador Full Stack – Sideqik",
-        "company": "",
+        "title": "Ingeniero de Software Senior – Sideqik",
         "period": "Feb 2022 – Sep 2022",
         "highlights": [
-          "Contribuí a una plataforma de marketing de influencers de comercio electrónico entregando funcionalidades end-to-end y pruebas de integración.",
-          "Trabajé con PostgreSQL, Ruby on Rails, Ember y Capybara; proporcioné recomendaciones técnicas y actualizaciones de base de datos."
+          "Desarrollé funcionalidades de punta a punta y pruebas de integración para una plataforma de marketing de influencers (Ruby on Rails, PostgreSQL, Ember, Capybara), incluyendo cambios de base de datos."
         ]
       },
       {
-        "title": "Senior Front-End – Sephora",
+        "title": "Ingeniero de Software Senior y Líder de Equipo Front-End – Sephora",
         "company": "vía Stateside, Costa Rica",
         "period": "2016 – 2022",
         "highlights": [
-          "Lideré equipo front-end para gestión de eventos en tienda y programación de Beauty Advisors en EE.UU. y Canadá",
-          "Desarrollé componentes principales de aplicaciones web (carrito de compras, checkout)",
-          "Implementé marcos de localización y optimización de rendimiento",
-          "Reconocido por innovación: ganador de hackathon de Sephora, nominado a Premio Maverik"
+          "Lideré un equipo front-end de 3 personas (2020 – 2022) que entregó el producto de agendamiento de Beauty Advisors y eventos en tienda, desplegado en todas las tiendas de EE. UU. y Canadá.",
+          "Construí componentes de e-commerce (carrito, checkout) que manejan datos personales de clientes (PII).",
+          "Mejoré el rendimiento del sitio entre 6 y 10%, extendí el framework JavaScript interno y construí un framework de localización.",
+          "Ganador del hackathon de Sephora; nominado al Maverik Prize."
+        ]
+      },
+      {
+        "title": "Ingeniero de Software – Cigna (HealthSpring), ServiceLink, Trailerpark",
+        "period": "2009 – 2016",
+        "highlights": [
+          "Construí APIs conformes con HIPAA para Cigna (HealthSpring), con protección CSRF.",
+          "Trabajé entre negocio e ingeniería, traduciendo requerimientos regulatorios en historias."
         ]
       }
     ]
   },
   "portfolio": {
-    "heading": "Proyectos Destacados",
+    "heading": "Proyectos",
     "view_code": "Ver código en GitHub",
     "projects": [
       {
@@ -191,7 +205,7 @@
         "description": "Servidor MCP local que convierte un repositorio de JavaScript, TypeScript o Python en un grafo, para que un agente de IA como Claude Code pueda consultar qué rompería un cambio, de qué depende y qué pruebas correr.",
         "highlights": [
           "Resuelve llamadas y referencias de JS/TS con la API del compilador de TypeScript; analiza Python con tree-sitter",
-          "Privado por diseño: sin red en ejecución, y nunca guarda ni devuelve código fuente",
+          "Sin acceso a red en ejecución; no guarda ni devuelve código fuente",
           "Compara el árbol de trabajo con su rama base: cambios estructurales, dependientes rotos y pruebas por correr",
           "Consultas Cypher de solo lectura sobre una base de datos de grafos embebida"
         ],
@@ -210,16 +224,16 @@
   },
   "education": {
     "heading": "Educación",
-    "degree": "Ingeniería Informática",
-    "institution": "Universidad Estatal a Distancia (UNED), Costa Rica"
+    "degree": "Bachiller en Ingeniería Informática",
+    "institution": "Universidad Estatal a Distancia (UNED), Costa Rica, 2025"
   },
   "blog": {
-    "heading": "Últimas Perspectivas",
+    "heading": "Blog",
     "placeholder": "Publicaciones de blog y artículos técnicos próximamente."
   },
   "contact": {
-    "heading": "Conectemos",
-    "intro": "Igualmente cómodo liderando equipos o contribuyendo como colaborador individual, aporto pasión por crear soluciones significativas, escalables y mantenibles que eleven tanto productos como personas.",
+    "heading": "Contacto",
+    "intro": "Disponible para trabajo remoto con EE. UU., como colaborador individual o líder de equipo. El correo es la mejor forma de contactarme.",
     "labels": {
       "contact": "Contacto",
       "location": "Ubicación"
@@ -228,8 +242,8 @@
   },
   "footer": {
     "title": "Luis Bonilla Villalobos",
-    "subtitle": "Ingeniero de Software | Líder Técnico | Consultor de Innovación",
-    "description": "Apasionado por crear soluciones significativas, escalables y mantenibles.",
+    "subtitle": "Ingeniero de Software Senior | Líder de Tecnología | IA Aplicada",
+    "description": "Ingeniero de software en Costa Rica; trabajo remoto con empresas de EE. UU.",
     "sections": {
       "contact": "Contacto",
       "quick_links": "Enlaces Rápidos"

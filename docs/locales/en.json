@@ -1,6 +1,6 @@
 {
-  "page_title": "Luis Bonilla - Software Engineer | Technical Lead",
-  "meta_description": "Luis Bonilla - Software Engineer & Technical Lead with 15+ years experience. Expert in React, Node.js, Python, AWS, and digital transformation. Available for innovative projects.",
+  "page_title": "Luis Bonilla - Senior Software Engineer | Technology Lead",
+  "meta_description": "Luis Bonilla - Senior Software Engineer & Technology Lead with 15+ years of experience in React, TypeScript, Node.js, Python and applied AI. Open to US remote roles.",
   "site_warning": {
     "text": "This site is under construction:",
     "description": "Some sections may be incomplete or currently under development.",
@@ -32,8 +32,8 @@
   },
   "hero": {
     "title": "Luis Bonilla Villalobos",
-    "subtitle": "Software Engineer | Technical Lead | Innovation Consultant",
-    "tagline": "Dynamic and highly creative software engineer with over 15 years of international experience delivering innovative solutions for leading companies in the US.",
+    "subtitle": "Senior Software Engineer | Technology Lead | Applied AI",
+    "tagline": "15+ years building software for US companies. Based in Costa Rica, open to US remote roles.",
     "cta_contact": "Get In Touch",
     "cta_resume": "Resume",
     "location": "San José, Costa Rica",
@@ -44,108 +44,117 @@
   },
   "about": {
     "heading": "Professional Summary",
-    "lead": "Dynamic and highly creative software engineer with over 15 years of international experience delivering innovative solutions for leading companies in the US. Recognized for technical leadership, building and empowering high-performance teams, and driving continuous improvement.",
-    "content": "Passionate about contributing as an individual contributor who bridges creativity, technical depth, and collaboration to deliver meaningful results. After a period dedicated to consulting and product R&D, I am eager to bring my expertise in innovation, automation, and digital transformation to forward-thinking organizations.",
+    "lead": "Software engineer with 15+ years of experience on products for US companies, including Sephora, Apple and Nissan. I have led teams since 2020.",
+    "content": "I work with operators and end users to define requirements and ship software. I use AI coding agents for implementation and check their work with tests, code-graph impact analysis and review. I have worked with sensitive and regulated data (PII, HIPAA). I work in Spanish and English.",
     "highlights": {
       "experience": {
         "value": "15+",
         "label": "Years of Experience",
         "aria_label": "15 plus"
       },
-      "companies": {
-        "value": "5+",
-        "label": "Major Companies",
-        "aria_label": "5 plus"
-      },
-      "commitment": {
-        "value": "100%",
-        "label": "Commitment to Quality",
-        "aria_label": "100 percent"
+      "team": {
+        "value": "8",
+        "label": "People on Largest Team Led",
+        "aria_label": "8"
       }
     }
   },
   "skills": {
-    "heading": "Key Skills",
-    "frontend": {
-      "title": "Front-End",
-      "items": [
-        "JavaScript",
-        "React",
-        "Bootstrap",
-        "Tailwind"
-      ]
-    },
-    "backend": {
-      "title": "Back-End",
-      "items": [
-        "NodeJS",
-        "Python",
-        "Django",
-        "Flask (anecdotal)",
-        ".NET / Ruby on Rails (anecdotal)"
-      ]
-    },
-    "databases": {
-      "title": "Databases",
-      "items": [
-        "PostgreSQL",
-        "MSSQL",
-        "MySQL"
-      ]
-    },
-    "devops": {
-      "title": "DevOps & Cloud",
-      "items": [
-        "Docker",
-        "CI/CD",
-        "Terraform",
-        "AWS",
-        "Prometheus",
-        "Grafana"
-      ]
-    },
-    "project_management": {
-      "title": "Project Management",
-      "items": [
-        "Agile Methodologies",
-        "Jira",
-        "Git / Version Control",
-        "Critical Path"
-      ]
-    },
-    "collaboration": {
-      "title": "Collaboration & Communication",
-      "items": [
-        "Mediation & cross-functional leadership",
-        "Mentoring",
-        "Technical documentation",
-        "Bilingual (Spanish / English)"
-      ]
-    }
+    "heading": "Skills",
+    "categories": [
+      {
+        "title": "AI & Agents",
+        "items": [
+          "Claude Code",
+          "Multi-agent orchestration",
+          "MCP servers",
+          "Agent skills",
+          "RAG, LangChain, Ollama",
+          "Code knowledge graphs"
+        ]
+      },
+      {
+        "title": "Front-End",
+        "items": [
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "Radix UI"
+        ]
+      },
+      {
+        "title": "Back-End",
+        "items": [
+          "Node.js",
+          "Python",
+          "Django, Flask",
+          "Ruby on Rails",
+          "PostgreSQL",
+          "Redis"
+        ]
+      },
+      {
+        "title": "Practices",
+        "items": [
+          "Requirements discovery",
+          "Solution architecture",
+          "Clean Architecture, SOLID",
+          "TDD",
+          "Code review"
+        ]
+      },
+      {
+        "title": "Data & Compliance",
+        "items": [
+          "Python data cleaning",
+          "Power BI",
+          "ArcGIS",
+          "PII, HIPAA"
+        ]
+      },
+      {
+        "title": "DevOps & Cloud",
+        "items": [
+          "Docker",
+          "CI/CD",
+          "Terraform",
+          "AWS",
+          "Prometheus, Grafana"
+        ]
+      }
+    ]
   },
   "experience": {
     "heading": "Professional Experience",
     "jobs": [
       {
-        "title": "Independent Consultant & Technology Innovation Leader",
-        "company": "",
-        "period": "Jan 2025 – Present",
+        "title": "Senior Full-Stack Engineer – Sofar Sounds",
+        "company": "via Please and Thank You",
+        "period": "Mar 2026 – Dec 2026",
         "highlights": [
-          "Led digital transformation and automation projects for SMEs and startups, implementing SaaS solutions with clean architecture and modern technologies (Node.js, Python, PostgreSQL, Redis) capable of large-scale data processing (>5,000 URLs/hour).",
-          "Developed CI/CD pipelines, automated testing (>85% coverage), and comprehensive monitoring (Prometheus, Grafana) for reliable operations.",
-          "Managed cloud migrations to improve delivery speed and resilience; mentored teams and promoted documentation and best practices.",
-          "Drove product R&D in media intelligence (NLP, sentiment analysis, reputation KPIs) from validation to go-to-market strategy."
+          "Worked directly with Ops and end users to scope and ship features for the internal platform that runs events, venues, artists and on-sales (React, TypeScript, Radix UI).",
+          "Delivered epics using multiple AI coding agents for implementation, review and tests.",
+          "Built reusable agent skills: Figma-to-React generation, design validation, visual and accessibility QA, and Jira automation.",
+          "Built the platform's Shopify integration: automated product creation, scheduled publishing and archiving, with handling for Shopify failures."
         ]
       },
       {
-        "title": "Technical Lead – Nissan",
+        "title": "Independent Software Engineer & Architect",
+        "period": "Jan 2025 – Mar 2026",
+        "highlights": [
+          "Solution Architect for SINAC, Costa Rica's National System of Conservation Areas (May – Nov 2025): cleaned and restructured an Excel-based inter-institutional information system with Python, and built Power BI dashboards and an ArcGIS prototype.",
+          "Documented the proposed architecture for SINAC: context, component and ER diagrams, use cases and service contracts.",
+          "Stabilized a chess-opening training MVP for a private client: split monolithic files into modules, fixed broken user flows and resolved cross-browser inconsistencies."
+        ]
+      },
+      {
+        "title": "Technical Lead – Nissan & Infiniti Canada",
         "company": "via Critical Mass, Costa Rica",
         "period": "Jun 2023 – Jan 2025",
         "highlights": [
-          "Revitalized critical project by enforcing coding standards, improving efficiency and robustness",
-          "Implemented comprehensive unit testing and TDD practices, reducing regressions",
-          "Streamlined code review processes and cultivated collaborative team environment",
-          "Coordinated with multiple teams to enhance CI/CD processes and restore timely deployments"
+          "Led an 8-person team on a product that had gone a year without a release; delivered the first one within 2 months.",
+          "Introduced TDD, structured code review and branch testing to contain technical debt.",
+          "Replaced UAT-driven cycles with product demos, and worked with the QA director to add QA Lead hours."
         ]
       },
       {
@@ -153,35 +162,40 @@
         "company": "via Critical Mass, Costa Rica",
         "period": "Nov 2022 – Jun 2023",
         "highlights": [
-          "Led team to improve maintainability, performance, and codebase cleanliness for key products",
-          "Utilized Python and modern frontend technologies to optimize features",
-          "Oversaw project delivery, including candidate interviews and cross-team communication"
+          "Led a 5-person team modernizing an internal product (Python, Flask, frontend refresh).",
+          "Interviewed candidates and was responsible for delivery."
         ]
       },
       {
-        "title": "Full Stack Developer – Sideqik",
-        "company": "",
+        "title": "Senior Software Engineer – Sideqik",
         "period": "Feb 2022 – Sep 2022",
         "highlights": [
-          "Contributed to an e-commerce influencer marketing platform delivering end-to-end features and integration tests.",
-          "Worked with PostgreSQL, Ruby on Rails, Ember and Capybara; provided technical recommendations and database updates."
+          "Built end-to-end features and integration tests for an influencer-marketing platform (Ruby on Rails, PostgreSQL, Ember, Capybara), including database changes."
         ]
       },
       {
-        "title": "Front-End Lead – Sephora",
+        "title": "Senior Software Engineer & Front-End Team Lead – Sephora",
         "company": "via Stateside, Costa Rica",
         "period": "2016 – 2022",
         "highlights": [
-          "Led front-end team for in-store event management and Beauty Advisor scheduling across US and Canada",
-          "Developed core web application components (shopping basket, checkout)",
-          "Implemented localization and performance optimization frameworks",
-          "Recognized for innovation: Sephora hackathon winner, Maverik Prize nominee"
+          "Led a 3-person front-end team (2020 – 2022) delivering the Beauty Advisor scheduling and in-store events product, rolled out to every store in the US and Canada.",
+          "Built e-commerce components (basket, checkout) that handle customer PII.",
+          "Improved site performance 6–10%, extended the in-house JavaScript framework and built a project-wide localization framework.",
+          "Sephora hackathon winner; Maverik Prize nominee."
+        ]
+      },
+      {
+        "title": "Software Engineer – Cigna (HealthSpring), ServiceLink, Trailerpark",
+        "period": "2009 – 2016",
+        "highlights": [
+          "Built HIPAA-compliant APIs for Cigna (HealthSpring), with CSRF protection.",
+          "Worked between business and engineering, breaking regulatory requirements into stories."
         ]
       }
     ]
   },
   "portfolio": {
-    "heading": "Featured Projects",
+    "heading": "Projects",
     "view_code": "View code on GitHub",
     "projects": [
       {
@@ -191,7 +205,7 @@
         "description": "Local MCP server that turns a JavaScript, TypeScript or Python repository into a graph, so an AI agent such as Claude Code can ask what a change would break, what it depends on and which tests to run.",
         "highlights": [
           "Resolves JS/TS calls and references with the TypeScript compiler API; parses Python with tree-sitter",
-          "Private by design: no network at runtime, and source code is never stored or returned",
+          "No network access at runtime; source code is not stored or returned",
           "Compares the working tree with its base branch: structural changes, broken dependents and tests to run",
           "Read-only Cypher queries on an embedded graph database"
         ],
@@ -211,15 +225,15 @@
   "education": {
     "heading": "Education",
     "degree": "B.Sc. Computer Engineering",
-    "institution": "Universidad Estatal a Distancia (UNED), Costa Rica"
+    "institution": "Universidad Estatal a Distancia (UNED), Costa Rica, 2025"
   },
   "blog": {
-    "heading": "Latest Insights",
+    "heading": "Blog",
     "placeholder": "Blog posts and technical articles coming soon."
   },
   "contact": {
-    "heading": "Let's Connect",
-    "intro": "Equally comfortable leading teams or contributing as an individual collaborator, I bring a passion for creating meaningful, scalable, and maintainable solutions that elevate both products and people.",
+    "heading": "Contact",
+    "intro": "Available for US remote roles, as an individual contributor or team lead. Email is the best way to reach me.",
     "labels": {
       "contact": "Contact",
       "location": "Location"
@@ -228,8 +242,8 @@
   },
   "footer": {
     "title": "Luis Bonilla Villalobos",
-    "subtitle": "Software Engineer | Technical Lead | Innovation Consultant",
-    "description": "Passionate about creating meaningful, scalable, and maintainable solutions.",
+    "subtitle": "Senior Software Engineer | Technology Lead | Applied AI",
+    "description": "Software engineer in Costa Rica, working remotely with US companies.",
     "sections": {
       "contact": "Contact",
       "quick_links": "Quick Links"
