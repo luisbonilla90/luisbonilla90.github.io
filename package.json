@@ -10,6 +10,7 @@
     "dev": "astro dev",
     "build": "astro check && astro build && npm run postbuild",
     "postbuild": "node scripts/rename-assets.mjs && node scripts/fix-asset-paths.mjs",
+    "build:resume": "node scripts/build-resume.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "test": "jest --passWithNoTests",

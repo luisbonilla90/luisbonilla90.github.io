@@ -1,7 +1,7 @@
 import { c as createComponent, d as createAstro, m as maybeRenderHead, b as addAttribute, a as renderTemplate } from './astro/server-i9JiH1AB.js';
 import 'kleur/colors';
 import 'clsx';
-import { e as es, a as en } from './es-37jIV6NF.js';
+import { e as es, a as en } from './es-B99rgxW0.js';
 
 const $$Astro$2 = createAstro();
 const $$About = createComponent(($$result, $$props, $$slots) => {

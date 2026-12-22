@@ -1,7 +1,7 @@
 import { c as createComponent, a as renderTemplate, m as maybeRenderHead, d as createAstro, b as addAttribute } from './astro/server-i9JiH1AB.js';
 import 'kleur/colors';
 import 'clsx';
-import { e as es, a as en } from './es-37jIV6NF.js';
+import { e as es, a as en } from './es-B99rgxW0.js';
 
 var __freeze = Object.freeze;
 var __defProp = Object.defineProperty;
@@ -17,7 +17,7 @@ const $$Hero = createComponent(($$result, $$props, $$slots) => {
   Astro2.self = $$Hero;
   const { lang = "en" } = Astro2.props;
   const { hero } = { en, es }[lang];
-  return renderTemplate`${maybeRenderHead()}<section id="hero" class="hero-section" aria-labelledby="hero-title"> <div class="container"> <h1 id="hero-title" class="hero-title" data-i18n="hero.title">${hero.title}</h1> <p class="hero-subtitle" data-i18n="hero.subtitle">${hero.subtitle}</p> <p class="hero-tagline" data-i18n="hero.tagline">${hero.tagline}</p> <div class="hero-cta"> <a href="#contact" class="btn btn-primary" aria-label="Navigate to contact section" data-i18n-aria-label="hero.aria_labels.cta_contact" data-i18n="hero.cta_contact">Get In Touch</a> <a href="docs/resume.md" id="download-resume-btn" class="btn btn-secondary" aria-label="Open resume markdown" data-i18n-aria-label="hero.aria_labels.cta_resume"> <span aria-hidden="true">📄</span> <span data-i18n="hero.cta_resume">Resume</span> </a> </div> <div class="hero-contact"> <p> <span aria-hidden="true">📍</span> <span data-i18n="hero.location">San José, Costa Rica</span> </p> <p> <span aria-hidden="true">📧</span> <a href="mailto:lbonillav7@gmail.com">lbonillav7@gmail.com</a> </p> </div> </div> </section>`;
+  return renderTemplate`${maybeRenderHead()}<section id="hero" class="hero-section" aria-labelledby="hero-title"> <div class="container"> <h1 id="hero-title" class="hero-title" data-i18n="hero.title">${hero.title}</h1> <p class="hero-subtitle" data-i18n="hero.subtitle">${hero.subtitle}</p> <p class="hero-tagline" data-i18n="hero.tagline">${hero.tagline}</p> <div class="hero-cta"> <a href="#contact" class="btn btn-primary" aria-label="Navigate to contact section" data-i18n-aria-label="hero.aria_labels.cta_contact" data-i18n="hero.cta_contact">Get In Touch</a> <a${addAttribute(`/resume/Luis_Bonilla_Resume_${lang}.pdf`, "href")} id="download-resume-btn" class="btn btn-secondary"${addAttribute(hero.aria_labels.cta_resume, "aria-label")} data-i18n-aria-label="hero.aria_labels.cta_resume"> <span aria-hidden="true">📄</span> <span data-i18n="hero.cta_resume">Resume</span> </a> </div> <div class="hero-contact"> <p> <span aria-hidden="true">📍</span> <span data-i18n="hero.location">San José, Costa Rica</span> </p> <p> <span aria-hidden="true">📧</span> <a href="mailto:lbonillav7@gmail.com">lbonillav7@gmail.com</a> </p> </div> </div> </section>`;
 }, "/mnt/ubuntu-data/projects/codebase/portfolio-codegraph/src/components/Hero.astro", void 0);
 
 const $$Astro = createAstro();
