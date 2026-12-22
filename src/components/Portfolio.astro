@@ -1,27 +1,20 @@
 ---
 // Portfolio Section Component
-// Featured projects showcase (placeholder for now)
+// Featured projects, taken from the resume
+import en from '../../public/locales/en.json';
 ---
 
-<section
-  id="portfolio"
-  class="portfolio-section"
-  aria-labelledby="portfolio-heading"
->
+<section id="portfolio" class="portfolio-section" aria-labelledby="portfolio-heading">
   <div class="container">
-    <h2 id="portfolio-heading" data-i18n="portfolio.heading">
-      Featured Projects
-    </h2>
-    <div class="projects">
-      <div class="project-placeholder" role="status" aria-live="polite">
-        <p>
-          <span aria-hidden="true">🚀</span>
-          <span data-i18n="portfolio.placeholder"
-            >Project showcase coming soon. Currently focusing on new
-            innovations in digital transformation and automation.</span
-          >
-        </p>
-      </div>
+    <h2 id="portfolio-heading" data-i18n="portfolio.heading">{en.portfolio.heading}</h2>
+    <div class="skills-grid">
+      {en.portfolio.projects.map((project, i) => (
+        <article class="skill-category">
+          <h3 data-i18n={`portfolio.projects.${i}.title`}>{project.title}</h3>
+          <p data-i18n={`portfolio.projects.${i}.description`}>{project.description}</p>
+          <p><strong data-i18n={`portfolio.projects.${i}.stack`}>{project.stack}</strong></p>
+        </article>
+      ))}
     </div>
   </div>
 </section>

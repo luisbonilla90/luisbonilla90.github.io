@@ -49,14 +49,15 @@ export default defineConfig({
             const cleanName = fileName.startsWith('_') ? fileName.slice(1) : fileName;
             const info = cleanName.split('.');
             const ext = info[info.length - 1];
+            const base = info.length > 1 ? info.slice(0, -1).join('.') : cleanName;
             if (/png|jpe?g|gif|svg/.test(ext)) {
-              return `assets/img/[name]-[hash][extname]`;
+              return `assets/img/${base}-[hash][extname]`;
             } else if (/woff|woff2|eot|ttf|otf/.test(ext)) {
-              return `assets/fonts/[name]-[hash][extname]`;
+              return `assets/fonts/${base}-[hash][extname]`;
             } else if (ext === 'css') {
-              return `assets/css/[name]-[hash][extname]`;
+              return `assets/css/${base}-[hash][extname]`;
             }
-            return `assets/[name]-[hash][extname]`;
+            return `assets/${base}-[hash][extname]`;
           },
         },
       },

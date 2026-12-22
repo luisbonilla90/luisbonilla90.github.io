@@ -1,0 +1,170 @@
+{
+  "experiences": [
+    {
+      "id": "patty-2026",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Please and Thank You (Sofar Sounds)",
+      "location": "",
+      "period": {
+        "start": "2026-03",
+        "end": "2026-12"
+      },
+      "summary": "Trabajo de producto en Backstage, la plataforma interna que gestiona eventos, venues, artistas y ventas.",
+      "star": {
+        "situation": "Backstage gestiona eventos, venues, artistas y ventas, y necesitaba un MVP de Shopify (épica de 25 issues).",
+        "task": "Definir y entregar la integración junto con Ops y usuarios finales.",
+        "action": "Construí la creación automática de productos, la publicación programada y el archivado al cierre de ventas, resiliente a fallas de Shopify; escribí casos de uso y plan de pruebas.",
+        "result": "Matriz de trazabilidad de los 25 issues para QA, Ops e Ingeniería."
+      },
+      "highlights": [
+        "Trabajé directamente con Ops y usuarios finales para definir y entregar funcionalidades (React, TypeScript, Radix UI).",
+        "Entregué épicas completas orquestando varios agentes de IA, desde la especificación hasta la implementación, la revisión y las pruebas.",
+        "Construí skills reutilizables de agentes: generación de componentes React desde Figma, validación de diseño, QA visual y de accesibilidad, y automatización de Jira.",
+        "Construí la integración Backstage–Shopify del MVP de Shopify (épica de 25 issues)."
+      ],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Radix UI",
+        "Shopify"
+      ]
+    },
+    {
+      "id": "independent-2025",
+      "title": "Ingeniero de Software y Arquitecto Independiente",
+      "company": "",
+      "location": "",
+      "period": {
+        "start": "2025-01",
+        "end": "2026-03"
+      },
+      "summary": "Arquitectura de soluciones y estabilización para clientes del sector público y privado.",
+      "star": {
+        "situation": "SINAC dependía de un sistema de información interinstitucional basado en Excel (SEMEC).",
+        "task": "Como arquitecto de soluciones en un proyecto multidisciplinario de 6 meses, reestructurarlo y definir cómo construir la siguiente versión.",
+        "action": "Limpié y reestructuré los datos con Python, agregué tablas y campos desagregados por género, y construí dashboards en Power BI y un prototipo con ArcGIS.",
+        "result": "Arquitectura lista para implementar: diagramas, casos de uso y contratos de servicio."
+      },
+      "highlights": [
+        "SINAC (Sistema Nacional de Áreas de Conservación), arquitecto de soluciones, may–nov 2025: reestructuré el sistema SEMEC con Python y construí dashboards en Power BI y un prototipo con ArcGIS.",
+        "Entregué diagramas de contexto, componentes y entidad-relación, casos de uso y contratos de servicio.",
+        "openmaster (MVP para entrenar aperturas de ajedrez): dividí archivos monolíticos en módulos (SOLID) y corregí flujos rotos e inconsistencias entre navegadores."
+      ],
+      "technologies": [
+        "Python",
+        "Power BI",
+        "ArcGIS"
+      ]
+    },
+    {
+      "id": "nissan-2023",
+      "title": "Technical Lead – Nissan e Infiniti Canadá",
+      "company": "vía Critical Mass",
+      "location": "",
+      "period": {
+        "start": "2023-06",
+        "end": "2025-01"
+      },
+      "summary": "Lideré un equipo de 8 personas en un producto que llevaba un año sin release.",
+      "star": {
+        "situation": "El producto llevaba un año sin release.",
+        "task": "Lograr que el equipo de 8 personas volviera a entregar.",
+        "action": "Identifiqué que QA necesitaba dirección más que horas y sumé tiempo de QA Lead; introduje TDD, revisión estructurada y demos de producto.",
+        "result": "Primer release entregado en 2 meses."
+      },
+      "highlights": [
+        "Entregamos el primer release en 2 meses.",
+        "Coordiné con la directora de QA la incorporación de horas de QA Lead en lugar de sumar testers.",
+        "Contuve la deuda técnica con TDD, revisión de código estructurada y pruebas por rama; reemplacé los ciclos de UAT por demos de producto."
+      ],
+      "technologies": [
+        "TDD",
+        "Code review"
+      ]
+    },
+    {
+      "id": "apple-2022",
+      "title": "Technical Lead – Apple",
+      "company": "vía Critical Mass",
+      "location": "",
+      "period": {
+        "start": "2022-11",
+        "end": "2023-06"
+      },
+      "summary": "Lideré un equipo de 5 personas en la modernización de un producto interno bajo NDA.",
+      "star": {},
+      "highlights": [
+        "Python, Flask y renovación del frontend.",
+        "Entrevisté candidatos y fui responsable de la entrega."
+      ],
+      "technologies": [
+        "Python",
+        "Flask",
+        "TDD"
+      ]
+    },
+    {
+      "id": "sideqik-2022",
+      "title": "Senior Software Engineer",
+      "company": "Sideqik",
+      "location": "",
+      "period": {
+        "start": "2022-02",
+        "end": "2022-09"
+      },
+      "summary": "Plataforma de marketing de influencers.",
+      "star": {},
+      "highlights": [
+        "Desarrollé funcionalidades de punta a punta y pruebas de integración, incluyendo cambios de base de datos (Ruby on Rails, PostgreSQL, Ember, Capybara)."
+      ],
+      "technologies": [
+        "Ruby on Rails",
+        "PostgreSQL",
+        "Ember",
+        "Capybara"
+      ]
+    },
+    {
+      "id": "sephora-2016",
+      "title": "Senior Software Engineer y Front-End Team Lead",
+      "company": "Stateside – cliente: Sephora",
+      "location": "",
+      "period": {
+        "start": "2016",
+        "end": "2022"
+      },
+      "summary": "Productos de e-commerce y de tienda; líder de equipo de 2020 a 2022.",
+      "star": {},
+      "highlights": [
+        "Lideré un equipo front-end de 3 personas que entregó el producto de agendamiento y eventos en todas las tiendas de EE. UU. y Canadá.",
+        "Construí carrito y checkout para un retailer con decenas de millones de clientes, manejando PII.",
+        "Mejoré el rendimiento del sitio entre 6 y 10% y construí un framework de localización.",
+        "Ganador del hackathon de Sephora; nominado al Maverik Prize."
+      ],
+      "technologies": [
+        "JavaScript",
+        "React"
+      ]
+    },
+    {
+      "id": "early-2009",
+      "title": "Ingeniero de Software",
+      "company": "Cigna (HealthSpring), ServiceLink, Trailerpark",
+      "location": "",
+      "period": {
+        "start": "2009",
+        "end": "2016"
+      },
+      "summary": "APIs y requerimientos, incluyendo datos de salud regulados.",
+      "star": {},
+      "highlights": [
+        "Construí APIs de baja latencia conformes con HIPAA para Cigna (HealthSpring), con protección CSRF.",
+        "Fui el puente entre negocio e ingeniería, traduciendo requerimientos regulatorios en historias."
+      ],
+      "technologies": [
+        "HIPAA",
+        "REST APIs"
+      ]
+    }
+  ]
+}

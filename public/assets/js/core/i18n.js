@@ -15,9 +15,16 @@ import {
 export class I18n {
   constructor() {
     this.supportedLanguages = SUPPORTED_LANGUAGES;
-    this.currentLanguage = localStorage.getItem(STORAGE_KEY) || this.detectDefaultLanguage();
+    this.currentLanguage = localStorage.getItem(STORAGE_KEY) || this.detectPageLanguage() || this.detectDefaultLanguage();
     this.translations = {};
     this.init();
+  }
+
+  /**
+   * Language implied by the route (/es/...), if any
+   */
+  detectPageLanguage() {
+    return /^\/es(\/|$)/.test(window.location.pathname) ? 'es' : null;
   }
 
   /**
@@ -46,6 +53,9 @@ export class I18n {
       this.applyTranslations();
       this.setupEventListeners();
       this.updateLanguageSelector();
+      window.dispatchEvent(
+        new CustomEvent('languageChanged', { detail: { language: this.currentLanguage } })
+      );
       console.log('i18n initialized with language:', this.currentLanguage);
     } catch (error) {
       console.error('Failed to initialize i18n:', error);
@@ -103,6 +113,15 @@ export class I18n {
       
       if (translation) {
         element.setAttribute('aria-label', translation);
+      }
+    });
+
+    // Update language-dependent links (e.g. the resume download)
+    document.querySelectorAll('[data-i18n-href]').forEach((element) => {
+      const translation = this.getNestedTranslation(element.getAttribute('data-i18n-href'));
+
+      if (translation) {
+        element.setAttribute('href', translation);
       }
     });
 

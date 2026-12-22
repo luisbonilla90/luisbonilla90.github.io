@@ -5,7 +5,7 @@
  */
 
 import { ThemeManager } from "./core/theme-manager.js";
-import { ResumeDownloader } from "./components/resume-downloader.js";
+import { ExperienceManager } from "./components/experience-manager.js";
 import { MobileMenu } from "./components/mobile-menu.js";
 import { BackToTop } from "./components/back-to-top.js";
 import { I18n } from "./core/i18n.js";
@@ -41,29 +41,15 @@ function initializeThemeManager() {
 }
 
 /**
- * Initialize resume download functionality
+ * Initialize experience manager with STAR format
  */
-function initializeResumeDownloader() {
+function initializeExperienceManager() {
   try {
-    const resumeDownloader = new ResumeDownloader();
-    const downloadButton = document.getElementById('download-resume-btn');
-    
-    if (downloadButton) {
-      downloadButton.addEventListener('click', async (event) => {
-        event.preventDefault();
-        // Use detected browser language from global app state if available
-        const lang = (window.portfolioApp && window.portfolioApp.browserLanguage) ? window.portfolioApp.browserLanguage : null;
-        await resumeDownloader.downloadResume(downloadButton, lang);
-      });
-      
-      console.log('Resume downloader initialized successfully');
-    } else {
-      console.warn('Download resume button not found');
-    }
-
-    return resumeDownloader;
+    const experienceManager = new ExperienceManager();
+    experienceManager.init();
+    return experienceManager;
   } catch (error) {
-    console.error('Failed to initialize resume downloader:', error);
+    console.error('Failed to initialize experience manager:', error);
     return null;
   }
 }
@@ -176,7 +162,7 @@ function initializeApplication() {
   initializeCopyrightYear();
   const themeManager = initializeThemeManager();
   const i18n = initializeI18n();
-  const resumeDownloader = initializeResumeDownloader();
+  const experienceManager = initializeExperienceManager();
   const mobileMenu = initializeMobileMenu();
   const backToTop = initializeBackToTop();
   // Ensure the language-select pseudo-element has the right text
@@ -212,7 +198,7 @@ function initializeApplication() {
   window.portfolioApp = {
     themeManager,
     i18n,
-    resumeDownloader,
+    experienceManager,
     mobileMenu,
     backToTop,
     version: '3.0.0', // Added i18n support with language selector
