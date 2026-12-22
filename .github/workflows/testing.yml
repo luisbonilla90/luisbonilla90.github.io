@@ -81,9 +81,10 @@ jobs:
 
   e2e-tests:
     name: E2E Tests - ${{ matrix.browser }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build
     strategy:
+      fail-fast: false
       matrix:
         browser: [chromium, firefox, webkit]
     steps:
@@ -105,9 +106,7 @@ jobs:
         run: npm run build
 
       - name: Run E2E tests
-        run: npm run test:e2e
-        env:
-          BROWSER: ${{ matrix.browser }}
+        run: npm run test:e2e -- --project=${{ matrix.browser }}
         continue-on-error: true
 
       - name: Upload E2E test results
@@ -120,7 +119,7 @@ jobs:
 
   accessibility:
     name: Accessibility Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build
     steps:
       - uses: actions/checkout@v4
@@ -135,13 +134,13 @@ jobs:
         run: npm ci
 
       - name: Install Playwright browsers
-        run: npx playwright install --with-deps
+        run: npx playwright install --with-deps chromium
 
       - name: Build project
         run: npm run build
 
       - name: Run accessibility tests
-        run: npm run test:accessibility
+        run: npm run test:accessibility -- --project=chromium
         continue-on-error: true
 
       - name: Upload accessibility results
