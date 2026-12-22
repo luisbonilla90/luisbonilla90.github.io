@@ -8,7 +8,7 @@
 import { BrowserDownloadService, DOMUIFeedbackService } from '../core/adapters.js';
 
 export class ResumeConfig {
-  static DEFAULT_PATH = 'docs/Luis_Bonilla_Resume_{lang}.pdf';
+  static DEFAULT_PATH = '/resume/Luis_Bonilla_Resume_{lang}.pdf';
   static DEFAULT_FILENAME = 'Luis_Bonilla_Resume_{lang}.pdf';
   static LOADING_MESSAGE = 'Downloading PDF...';
   static ERROR_PREFIX = 'Error downloading resume: ';

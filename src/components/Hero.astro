@@ -27,10 +27,10 @@ const { hero } = { en, es }[lang];
         >Get In Touch</a
       >
       <a
-        href="docs/resume.md"
+        href={`/resume/Luis_Bonilla_Resume_${lang}.pdf`}
         id="download-resume-btn"
         class="btn btn-secondary"
-        aria-label="Open resume markdown"
+        aria-label={hero.aria_labels.cta_resume}
         data-i18n-aria-label="hero.aria_labels.cta_resume"
       >
         <span aria-hidden="true">📄</span>
