@@ -182,7 +182,31 @@
   },
   "portfolio": {
     "heading": "Featured Projects",
-    "placeholder": "Project showcase coming soon. Currently focusing on new innovations in digital transformation and automation."
+    "view_code": "View code on GitHub",
+    "projects": [
+      {
+        "id": "codegraph-mcp",
+        "title": "codegraph-mcp",
+        "category": "Open source · MCP server",
+        "description": "Local MCP server that turns a JavaScript, TypeScript or Python repository into a graph, so an AI agent such as Claude Code can ask what a change would break, what it depends on and which tests to run.",
+        "highlights": [
+          "Resolves JS/TS calls and references with the TypeScript compiler API; parses Python with tree-sitter",
+          "Private by design: no network at runtime, and source code is never stored or returned",
+          "Compares the working tree with its base branch: structural changes, broken dependents and tests to run",
+          "Read-only Cypher queries on an embedded graph database"
+        ],
+        "credit": "Hardened derivative of CartographAI/mcp-server-codegraph. MIT license.",
+        "technologies": [
+          "TypeScript",
+          "Node.js",
+          "MCP",
+          "tree-sitter",
+          "LadybugDB",
+          "Cypher"
+        ],
+        "url": "https://github.com/luisbonilla90/codegraph-mcp"
+      }
+    ]
   },
   "education": {
     "heading": "Education",

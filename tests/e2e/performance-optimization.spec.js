@@ -47,7 +47,7 @@ test.describe('PageSpeed Optimization E2E Tests', () => {
       await page.goto('/');
 
       // CSS should load with preload strategy
-      const cssLoaded = requests.some(r => r.url.includes('slug_-Brwjqqt2.css'));
+      const cssLoaded = requests.some(r => /slug_-[\w-]+\.css$/.test(r.url));
       expect(cssLoaded).toBeTruthy();
     });
 

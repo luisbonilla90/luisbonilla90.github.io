@@ -1,85 +1,51 @@
 /**
- * Unit Tests for Asset Path Utilities
- * Verifies that asset paths are correctly formatted and relative
+ * Unit Tests for the post-build asset path script
+ * Relative asset paths return 404 on nested pages (/portfolio/, /es/...)
  */
 
-describe('Asset Path Utilities', () => {
-  it('should generate relative asset paths', () => {
-    const assetPath = (path) => `assets/${path}`;
-    
-    expect(assetPath('css/slug_-Brwjqqt2.css')).toBe('assets/css/slug_-Brwjqqt2.css');
-    expect(assetPath('js/main.js')).toBe('assets/js/main.js');
-    expect(assetPath('img/favico/favico_16.jpg')).toBe('assets/img/favico/favico_16.jpg');
+import { execFileSync } from 'child_process';
+import fs from 'fs';
+import os from 'os';
+import path from 'path';
+
+const script = path.join(process.cwd(), 'scripts/fix-asset-paths.mjs');
+
+describe('fix-asset-paths script', () => {
+  let dir;
+
+  const fix = (html, file = 'index.html') => {
+    const target = path.join(dir, file);
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.writeFileSync(target, html);
+    execFileSync(process.execPath, [script, dir], { stdio: 'pipe' });
+    return fs.readFileSync(target, 'utf-8');
+  };
+
+  beforeEach(() => {
+    dir = fs.mkdtempSync(path.join(os.tmpdir(), 'asset-paths-'));
   });
 
-  it('should not include absolute path prefixes', () => {
-    const paths = [
-      'assets/css/slug_-Brwjqqt2.css',
-      'assets/js/main.js',
-      'assets/img/profile.jpg',
-    ];
-
-    paths.forEach((path) => {
-      expect(path).not.toMatch(/^\/assets/);
-      expect(path).not.toMatch(/^\.\/assets/);
-      expect(path).toMatch(/^assets/);
-    });
+  afterEach(() => {
+    fs.rmSync(dir, { recursive: true, force: true });
   });
 
-  it('should preserve CSS filename without underscore prefix', () => {
-    const cssFile = 'slug_-Brwjqqt2.css';
-    expect(cssFile).not.toMatch(/^_/);
-    expect(cssFile).toMatch(/^slug_/);
+  it('should make relative asset paths root-absolute on nested pages', () => {
+    const html = '<script src="assets/js/main.js"></script><link href="assets/img/f.jpg">';
+
+    expect(fix(html, 'es/portfolio/index.html')).toBe(
+      '<script src="/assets/js/main.js"></script><link href="/assets/img/f.jpg">'
+    );
   });
 
-  it('should format image asset paths correctly', () => {
-    const imagePath = (file) => `assets/img/${file}`;
-    
-    expect(imagePath('favico/favico_16.jpg')).toBe('assets/img/favico/favico_16.jpg');
-    expect(imagePath('favico/favico_32.jpg')).toBe('assets/img/favico/favico_32.jpg');
-    expect(imagePath('profile.jpg')).toBe('assets/img/profile.jpg');
+  it('should drop the underscore prefix from CSS files and keep the path absolute', () => {
+    expect(fix('<link href="/assets/css/_slug_-abc.css">')).toBe(
+      '<link href="/assets/css/slug_-abc.css">'
+    );
   });
 
-  it('should format JavaScript asset paths correctly', () => {
-    const jsPath = (file) => `assets/js/${file}`;
-    
-    expect(jsPath('main.js')).toBe('assets/js/main.js');
-    expect(jsPath('BaseLayout-CFq8O-ze.js')).toBe('assets/js/BaseLayout-CFq8O-ze.js');
-  });
+  it('should leave absolute and external URLs untouched', () => {
+    const html = '<script src="/assets/js/main.js"></script><a href="https://example.com/assets/x">x</a>';
 
-  it('should validate correct asset path structure', () => {
-    const validPaths = [
-      'assets/css/slug_-Brwjqqt2.css',
-      'assets/js/main.js',
-      'assets/img/profile.jpg',
-      'assets/img/favico/favico_16.jpg',
-    ];
-
-    validPaths.forEach((path) => {
-      const parts = path.split('/');
-      expect(parts[0]).toBe('assets');
-      expect(parts.length).toBeGreaterThanOrEqual(3);
-    });
-  });
-
-  it('should not allow Windows-style paths', () => {
-    const windowsPaths = [
-      'assets\\css\\style.css',
-      'assets\\js\\main.js',
-    ];
-
-    windowsPaths.forEach((path) => {
-      expect(path).toContain('\\');
-    });
-  });
-
-  it('should handle asset paths with multiple segments', () => {
-    const complexPath = 'assets/img/favico/favico_16.jpg';
-    const segments = complexPath.split('/');
-    
-    expect(segments[0]).toBe('assets');
-    expect(segments[1]).toBe('img');
-    expect(segments[2]).toBe('favico');
-    expect(segments[3]).toBe('favico_16.jpg');
+    expect(fix(html)).toBe(html);
   });
 });
